@@ -1,0 +1,338 @@
+2026-05-01 23:48:26 | INFO     | === Quantum IDS Session Started ===
+2026-05-01 23:48:27 | DEBUG    | Iteration 0001: QBER = 0.0000 (0.00%)
+2026-05-01 23:48:30 | DEBUG    | Iteration 0002: QBER = 0.0000 (0.00%)
+2026-05-01 23:48:30 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 192.0.2.169 → 192.168.1.24 (TCP:22).
+2026-05-01 23:48:32 | DEBUG    | Iteration 0003: QBER = 0.0000 (0.00%)
+2026-05-01 23:48:34 | DEBUG    | Iteration 0004: QBER = 0.0000 (0.00%)
+2026-05-01 23:48:37 | DEBUG    | Iteration 0005: QBER = 0.0000 (0.00%)
+2026-05-01 23:48:37 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 203.0.113.148 → 192.168.3.18 (TCP:22).
+2026-05-01 23:48:39 | DEBUG    | Iteration 0006: QBER = 0.0000 (0.00%)
+2026-05-01 23:48:41 | DEBUG    | Iteration 0007: QBER = 0.0000 (0.00%)
+2026-05-01 23:48:43 | DEBUG    | Iteration 0008: QBER = 0.0000 (0.00%)
+2026-05-01 23:48:46 | DEBUG    | Iteration 0009: QBER = 0.0000 (0.00%)
+2026-05-01 23:48:48 | DEBUG    | Iteration 0010: QBER = 0.0000 (0.00%)
+2026-05-01 23:48:48 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 203.0.113.230 → 192.168.3.23 (TCP:22).
+2026-05-01 23:48:50 | DEBUG    | Iteration 0011: QBER = 0.0000 (0.00%)
+2026-05-01 23:48:53 | DEBUG    | Iteration 0012: QBER = 0.0000 (0.00%)
+2026-05-01 23:48:55 | DEBUG    | Iteration 0013: QBER = 0.0000 (0.00%)
+2026-05-01 23:48:57 | DEBUG    | Iteration 0014: QBER = 0.0000 (0.00%)
+2026-05-01 23:56:24 | INFO     | === Quantum IDS Session Started ===
+2026-05-01 23:56:26 | DEBUG    | Iteration 0001: QBER = 0.0000 (0.00%)
+2026-05-01 23:56:29 | DEBUG    | Iteration 0002: QBER = 0.0000 (0.00%)
+2026-05-01 23:56:31 | DEBUG    | Iteration 0003: QBER = 0.0000 (0.00%)
+2026-05-01 23:56:31 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 198.51.100.57 → 192.168.1.15 (TCP:22).
+2026-05-01 23:56:33 | DEBUG    | Iteration 0004: QBER = 0.0000 (0.00%)
+2026-05-01 23:56:36 | DEBUG    | Iteration 0005: QBER = 0.0000 (0.00%)
+2026-05-01 23:56:38 | DEBUG    | Iteration 0006: QBER = 0.0000 (0.00%)
+2026-05-01 23:56:40 | DEBUG    | Iteration 0007: QBER = 0.0000 (0.00%)
+2026-05-01 23:56:43 | DEBUG    | Iteration 0008: QBER = 0.0000 (0.00%)
+2026-05-01 23:56:43 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 192.0.2.13 → 192.168.2.16 (TCP:22).
+2026-05-01 23:56:45 | DEBUG    | Iteration 0009: QBER = 0.0000 (0.00%)
+2026-05-01 23:56:48 | DEBUG    | Iteration 0010: QBER = 0.0000 (0.00%)
+2026-05-01 23:56:50 | DEBUG    | Iteration 0011: QBER = 0.0000 (0.00%)
+2026-05-01 23:56:52 | DEBUG    | Iteration 0012: QBER = 0.0000 (0.00%)
+2026-05-01 23:56:55 | DEBUG    | Iteration 0013: QBER = 0.0000 (0.00%)
+2026-05-01 23:56:55 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 192.0.2.175 → 192.168.2.23 (TCP:22).
+2026-05-01 23:56:57 | DEBUG    | Iteration 0014: QBER = 0.0000 (0.00%)
+2026-05-01 23:57:00 | DEBUG    | Iteration 0015: QBER = 0.0000 (0.00%)
+2026-05-01 23:57:00 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 192.0.2.216 → 192.168.1.15 (TCP:22).
+2026-05-01 23:57:02 | DEBUG    | Iteration 0016: QBER = 0.0000 (0.00%)
+2026-05-01 23:57:04 | DEBUG    | Iteration 0017: QBER = 0.0000 (0.00%)
+2026-05-01 23:57:07 | DEBUG    | Iteration 0018: QBER = 0.0000 (0.00%)
+2026-05-01 23:57:07 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 192.0.2.156 → 192.168.3.27 (TCP:22).
+2026-05-01 23:57:09 | DEBUG    | Iteration 0019: QBER = 0.0000 (0.00%)
+2026-05-01 23:57:12 | DEBUG    | Iteration 0020: QBER = 0.0000 (0.00%)
+2026-05-01 23:57:14 | DEBUG    | Iteration 0021: QBER = 0.0000 (0.00%)
+2026-05-01 23:57:16 | DEBUG    | Iteration 0022: QBER = 0.0000 (0.00%)
+2026-05-01 23:57:19 | DEBUG    | Iteration 0023: QBER = 0.0000 (0.00%)
+2026-05-01 23:57:19 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 198.51.100.126 → 192.168.1.16 (TCP:22).
+2026-05-01 23:57:21 | DEBUG    | Iteration 0024: QBER = 0.0000 (0.00%)
+2026-05-01 23:57:23 | DEBUG    | Iteration 0025: QBER = 0.0000 (0.00%)
+2026-05-01 23:57:26 | DEBUG    | Iteration 0026: QBER = 0.0000 (0.00%)
+2026-05-01 23:57:28 | DEBUG    | Iteration 0027: QBER = 0.0000 (0.00%)
+2026-05-01 23:57:31 | DEBUG    | Iteration 0028: QBER = 0.0000 (0.00%)
+2026-05-01 23:57:33 | DEBUG    | Iteration 0029: QBER = 0.0000 (0.00%)
+2026-05-01 23:57:33 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 192.0.2.102 → 192.168.1.22 (TCP:22).
+2026-05-01 23:57:36 | DEBUG    | Iteration 0030: QBER = 0.0000 (0.00%)
+2026-05-01 23:57:36 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 198.51.100.190 → 192.168.2.29 (TCP:22).
+2026-05-01 23:57:38 | DEBUG    | Iteration 0031: QBER = 0.0000 (0.00%)
+2026-05-01 23:57:40 | DEBUG    | Iteration 0032: QBER = 0.0000 (0.00%)
+2026-05-01 23:57:43 | DEBUG    | Iteration 0033: QBER = 0.0000 (0.00%)
+2026-05-01 23:57:43 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 192.0.2.4 → 192.168.1.26 (TCP:22).
+2026-05-01 23:57:45 | DEBUG    | Iteration 0034: QBER = 0.0000 (0.00%)
+2026-05-01 23:57:48 | DEBUG    | Iteration 0035: QBER = 0.0000 (0.00%)
+2026-05-01 23:57:50 | DEBUG    | Iteration 0036: QBER = 0.0000 (0.00%)
+2026-05-01 23:57:53 | DEBUG    | Iteration 0037: QBER = 0.0000 (0.00%)
+2026-05-01 23:57:53 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 203.0.113.213 → 192.168.2.5 (TCP:22).
+2026-05-01 23:57:55 | DEBUG    | Iteration 0038: QBER = 0.0000 (0.00%)
+2026-05-01 23:57:58 | DEBUG    | Iteration 0039: QBER = 0.0000 (0.00%)
+2026-05-01 23:58:00 | DEBUG    | Iteration 0040: QBER = 0.0000 (0.00%)
+2026-05-01 23:58:00 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 192.0.2.69 → 192.168.3.10 (TCP:22).
+2026-05-01 23:58:02 | DEBUG    | Iteration 0041: QBER = 0.0000 (0.00%)
+2026-05-01 23:58:05 | DEBUG    | Iteration 0042: QBER = 0.0000 (0.00%)
+2026-05-01 23:58:07 | DEBUG    | Iteration 0043: QBER = 0.0000 (0.00%)
+2026-05-01 23:58:10 | DEBUG    | Iteration 0044: QBER = 0.0000 (0.00%)
+2026-05-01 23:58:12 | DEBUG    | Iteration 0045: QBER = 0.0000 (0.00%)
+2026-05-01 23:58:15 | DEBUG    | Iteration 0046: QBER = 0.0000 (0.00%)
+2026-05-01 23:58:17 | DEBUG    | Iteration 0047: QBER = 0.0000 (0.00%)
+2026-05-01 23:58:20 | DEBUG    | Iteration 0048: QBER = 0.0000 (0.00%)
+2026-05-01 23:58:22 | DEBUG    | Iteration 0049: QBER = 0.0000 (0.00%)
+2026-05-01 23:58:24 | DEBUG    | Iteration 0050: QBER = 0.0000 (0.00%)
+2026-05-01 23:58:27 | DEBUG    | Iteration 0051: QBER = 0.0000 (0.00%)
+2026-05-01 23:58:29 | DEBUG    | Iteration 0052: QBER = 0.0000 (0.00%)
+2026-05-01 23:58:32 | DEBUG    | Iteration 0053: QBER = 0.0000 (0.00%)
+2026-05-01 23:58:34 | DEBUG    | Iteration 0054: QBER = 0.0000 (0.00%)
+2026-05-01 23:58:37 | DEBUG    | Iteration 0055: QBER = 0.0000 (0.00%)
+2026-05-01 23:58:39 | DEBUG    | Iteration 0056: QBER = 0.0000 (0.00%)
+2026-05-01 23:58:42 | DEBUG    | Iteration 0057: QBER = 0.0000 (0.00%)
+2026-05-01 23:58:44 | DEBUG    | Iteration 0058: QBER = 0.0000 (0.00%)
+2026-05-01 23:58:44 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 192.0.2.78 → 192.168.1.13 (TCP:22).
+2026-05-01 23:58:46 | DEBUG    | Iteration 0059: QBER = 0.0000 (0.00%)
+2026-05-01 23:58:49 | DEBUG    | Iteration 0060: QBER = 0.0000 (0.00%)
+2026-05-01 23:58:51 | DEBUG    | Iteration 0061: QBER = 0.0000 (0.00%)
+2026-05-01 23:58:54 | DEBUG    | Iteration 0062: QBER = 0.0000 (0.00%)
+2026-05-01 23:58:56 | DEBUG    | Iteration 0063: QBER = 0.0000 (0.00%)
+2026-05-01 23:58:58 | DEBUG    | Iteration 0064: QBER = 0.0000 (0.00%)
+2026-05-01 23:59:01 | DEBUG    | Iteration 0065: QBER = 0.0000 (0.00%)
+2026-05-01 23:59:03 | DEBUG    | Iteration 0066: QBER = 0.0000 (0.00%)
+2026-05-01 23:59:06 | DEBUG    | Iteration 0067: QBER = 0.0000 (0.00%)
+2026-05-01 23:59:08 | DEBUG    | Iteration 0068: QBER = 0.0000 (0.00%)
+2026-05-01 23:59:11 | DEBUG    | Iteration 0069: QBER = 0.0000 (0.00%)
+2026-05-01 23:59:11 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 192.0.2.60 → 192.168.2.4 (TCP:22).
+2026-05-01 23:59:13 | DEBUG    | Iteration 0070: QBER = 0.0000 (0.00%)
+2026-05-01 23:59:15 | DEBUG    | Iteration 0071: QBER = 0.0000 (0.00%)
+2026-05-01 23:59:18 | DEBUG    | Iteration 0072: QBER = 0.0000 (0.00%)
+2026-05-01 23:59:20 | DEBUG    | Iteration 0073: QBER = 0.0000 (0.00%)
+2026-05-01 23:59:23 | DEBUG    | Iteration 0074: QBER = 0.0000 (0.00%)
+2026-05-01 23:59:23 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 192.0.2.114 → 192.168.1.27 (TCP:22).
+2026-05-01 23:59:25 | DEBUG    | Iteration 0075: QBER = 0.0000 (0.00%)
+2026-05-01 23:59:27 | DEBUG    | Iteration 0076: QBER = 0.0000 (0.00%)
+2026-05-01 23:59:30 | DEBUG    | Iteration 0077: QBER = 0.0000 (0.00%)
+2026-05-01 23:59:32 | DEBUG    | Iteration 0078: QBER = 0.0000 (0.00%)
+2026-05-01 23:59:35 | DEBUG    | Iteration 0079: QBER = 0.0000 (0.00%)
+2026-05-01 23:59:37 | DEBUG    | Iteration 0080: QBER = 0.0000 (0.00%)
+2026-05-01 23:59:39 | DEBUG    | Iteration 0081: QBER = 0.0000 (0.00%)
+2026-05-01 23:59:42 | DEBUG    | Iteration 0082: QBER = 0.0000 (0.00%)
+2026-05-01 23:59:44 | DEBUG    | Iteration 0083: QBER = 0.0000 (0.00%)
+2026-05-01 23:59:47 | DEBUG    | Iteration 0084: QBER = 0.0000 (0.00%)
+2026-05-01 23:59:49 | DEBUG    | Iteration 0085: QBER = 0.0000 (0.00%)
+2026-05-01 23:59:51 | DEBUG    | Iteration 0086: QBER = 0.0000 (0.00%)
+2026-05-01 23:59:54 | DEBUG    | Iteration 0087: QBER = 0.0000 (0.00%)
+2026-05-01 23:59:56 | DEBUG    | Iteration 0088: QBER = 0.0000 (0.00%)
+2026-05-01 23:59:59 | DEBUG    | Iteration 0089: QBER = 0.0000 (0.00%)
+2026-05-02 00:00:01 | DEBUG    | Iteration 0090: QBER = 0.0000 (0.00%)
+2026-05-02 00:00:04 | DEBUG    | Iteration 0091: QBER = 0.0000 (0.00%)
+2026-05-02 00:00:06 | DEBUG    | Iteration 0092: QBER = 0.0000 (0.00%)
+2026-05-02 00:00:08 | DEBUG    | Iteration 0093: QBER = 0.0000 (0.00%)
+2026-05-02 00:00:11 | DEBUG    | Iteration 0094: QBER = 0.0000 (0.00%)
+2026-05-02 00:00:13 | DEBUG    | Iteration 0095: QBER = 0.0000 (0.00%)
+2026-05-02 00:00:16 | DEBUG    | Iteration 0096: QBER = 0.0000 (0.00%)
+2026-05-02 00:00:18 | DEBUG    | Iteration 0097: QBER = 0.0000 (0.00%)
+2026-05-02 00:00:20 | DEBUG    | Iteration 0098: QBER = 0.0000 (0.00%)
+2026-05-02 00:00:23 | DEBUG    | Iteration 0099: QBER = 0.0000 (0.00%)
+2026-05-02 00:00:25 | DEBUG    | Iteration 0100: QBER = 0.0000 (0.00%)
+2026-05-02 00:00:28 | DEBUG    | Iteration 0101: QBER = 0.0000 (0.00%)
+2026-05-02 00:00:30 | DEBUG    | Iteration 0102: QBER = 0.0000 (0.00%)
+2026-05-02 00:00:32 | DEBUG    | Iteration 0103: QBER = 0.0000 (0.00%)
+2026-05-02 00:00:32 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 192.0.2.25 → 192.168.1.29 (TCP:22).
+2026-05-02 00:00:35 | DEBUG    | Iteration 0104: QBER = 0.0000 (0.00%)
+2026-05-02 00:00:37 | DEBUG    | Iteration 0105: QBER = 0.0000 (0.00%)
+2026-05-02 00:00:40 | DEBUG    | Iteration 0106: QBER = 0.0000 (0.00%)
+2026-05-02 00:00:40 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 198.51.100.243 → 192.168.1.22 (TCP:22).
+2026-05-02 00:00:42 | DEBUG    | Iteration 0107: QBER = 0.0000 (0.00%)
+2026-05-02 00:00:44 | DEBUG    | Iteration 0108: QBER = 0.0000 (0.00%)
+2026-05-02 00:00:47 | DEBUG    | Iteration 0109: QBER = 0.0000 (0.00%)
+2026-05-02 00:00:49 | DEBUG    | Iteration 0110: QBER = 0.0000 (0.00%)
+2026-05-02 00:00:51 | DEBUG    | Iteration 0111: QBER = 0.0000 (0.00%)
+2026-05-02 00:00:51 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 192.0.2.66 → 192.168.3.27 (TCP:22).
+2026-05-02 00:00:54 | DEBUG    | Iteration 0112: QBER = 0.0000 (0.00%)
+2026-05-02 00:00:54 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 198.51.100.213 → 192.168.3.4 (TCP:22).
+2026-05-02 00:00:56 | DEBUG    | Iteration 0113: QBER = 0.0000 (0.00%)
+2026-05-02 00:00:58 | DEBUG    | Iteration 0114: QBER = 0.0000 (0.00%)
+2026-05-02 00:01:01 | DEBUG    | Iteration 0115: QBER = 0.0000 (0.00%)
+2026-05-02 00:01:03 | DEBUG    | Iteration 0116: QBER = 0.0000 (0.00%)
+2026-05-02 00:01:03 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 192.0.2.161 → 192.168.2.27 (TCP:22).
+2026-05-02 00:01:05 | DEBUG    | Iteration 0117: QBER = 0.0000 (0.00%)
+2026-05-02 00:01:08 | DEBUG    | Iteration 0118: QBER = 0.0000 (0.00%)
+2026-05-02 00:01:10 | DEBUG    | Iteration 0119: QBER = 0.0000 (0.00%)
+2026-05-02 00:01:10 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 192.0.2.166 → 192.168.3.6 (TCP:22).
+2026-05-02 00:01:13 | DEBUG    | Iteration 0120: QBER = 0.0000 (0.00%)
+2026-05-02 00:01:15 | DEBUG    | Iteration 0121: QBER = 0.0000 (0.00%)
+2026-05-02 00:01:17 | DEBUG    | Iteration 0122: QBER = 0.0000 (0.00%)
+2026-05-02 00:01:20 | DEBUG    | Iteration 0123: QBER = 0.0000 (0.00%)
+2026-05-02 00:01:22 | DEBUG    | Iteration 0124: QBER = 0.0000 (0.00%)
+2026-05-02 00:01:24 | DEBUG    | Iteration 0125: QBER = 0.0000 (0.00%)
+2026-05-02 00:01:27 | DEBUG    | Iteration 0126: QBER = 0.0000 (0.00%)
+2026-05-02 00:01:27 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 192.0.2.189 → 192.168.3.11 (TCP:22).
+2026-05-02 00:01:29 | DEBUG    | Iteration 0127: QBER = 0.0000 (0.00%)
+2026-05-02 00:01:29 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 192.0.2.121 → 192.168.1.19 (TCP:22).
+2026-05-02 00:01:32 | DEBUG    | Iteration 0128: QBER = 0.0000 (0.00%)
+2026-05-02 00:01:34 | DEBUG    | Iteration 0129: QBER = 0.0000 (0.00%)
+2026-05-02 00:01:37 | DEBUG    | Iteration 0130: QBER = 0.0000 (0.00%)
+2026-05-02 00:01:39 | DEBUG    | Iteration 0131: QBER = 0.0000 (0.00%)
+2026-05-02 00:01:41 | DEBUG    | Iteration 0132: QBER = 0.0000 (0.00%)
+2026-05-02 00:01:41 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 192.0.2.149 → 192.168.2.21 (TCP:22).
+2026-05-02 00:01:44 | DEBUG    | Iteration 0133: QBER = 0.0000 (0.00%)
+2026-05-02 00:01:46 | DEBUG    | Iteration 0134: QBER = 0.0000 (0.00%)
+2026-05-02 00:01:49 | DEBUG    | Iteration 0135: QBER = 0.0000 (0.00%)
+2026-05-02 00:01:51 | DEBUG    | Iteration 0136: QBER = 0.0000 (0.00%)
+2026-05-02 00:01:53 | DEBUG    | Iteration 0137: QBER = 0.0000 (0.00%)
+2026-05-02 00:01:56 | DEBUG    | Iteration 0138: QBER = 0.0000 (0.00%)
+2026-05-02 00:01:58 | DEBUG    | Iteration 0139: QBER = 0.0000 (0.00%)
+2026-05-02 00:02:01 | DEBUG    | Iteration 0140: QBER = 0.0000 (0.00%)
+2026-05-02 00:02:03 | DEBUG    | Iteration 0141: QBER = 0.0000 (0.00%)
+2026-05-02 00:02:06 | DEBUG    | Iteration 0142: QBER = 0.0000 (0.00%)
+2026-05-02 00:02:08 | DEBUG    | Iteration 0143: QBER = 0.0000 (0.00%)
+2026-05-02 00:02:11 | DEBUG    | Iteration 0144: QBER = 0.0000 (0.00%)
+2026-05-02 00:02:13 | DEBUG    | Iteration 0145: QBER = 0.0000 (0.00%)
+2026-05-02 00:02:16 | DEBUG    | Iteration 0146: QBER = 0.0000 (0.00%)
+2026-05-02 00:02:18 | DEBUG    | Iteration 0147: QBER = 0.0000 (0.00%)
+2026-05-02 00:02:18 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 203.0.113.252 → 192.168.1.2 (TCP:22).
+2026-05-02 00:02:20 | DEBUG    | Iteration 0148: QBER = 0.0000 (0.00%)
+2026-05-02 00:02:23 | DEBUG    | Iteration 0149: QBER = 0.0000 (0.00%)
+2026-05-02 00:02:25 | DEBUG    | Iteration 0150: QBER = 0.0000 (0.00%)
+2026-05-02 00:02:25 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 203.0.113.50 → 192.168.1.4 (TCP:22).
+2026-05-02 00:02:27 | DEBUG    | Iteration 0151: QBER = 0.0000 (0.00%)
+2026-05-02 00:02:30 | DEBUG    | Iteration 0152: QBER = 0.0000 (0.00%)
+2026-05-02 00:02:32 | DEBUG    | Iteration 0153: QBER = 0.0000 (0.00%)
+2026-05-02 00:02:35 | DEBUG    | Iteration 0154: QBER = 0.0000 (0.00%)
+2026-05-02 00:02:35 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 203.0.113.181 → 192.168.2.17 (TCP:22).
+2026-05-02 00:02:37 | DEBUG    | Iteration 0155: QBER = 0.0000 (0.00%)
+2026-05-02 00:02:39 | DEBUG    | Iteration 0156: QBER = 0.0000 (0.00%)
+2026-05-02 00:02:42 | DEBUG    | Iteration 0157: QBER = 0.0000 (0.00%)
+2026-05-02 00:02:44 | DEBUG    | Iteration 0158: QBER = 0.0000 (0.00%)
+2026-05-02 00:02:47 | DEBUG    | Iteration 0159: QBER = 0.0000 (0.00%)
+2026-05-02 00:02:47 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 203.0.113.30 → 192.168.2.19 (TCP:22).
+2026-05-02 00:02:50 | DEBUG    | Iteration 0160: QBER = 0.0000 (0.00%)
+2026-05-02 00:02:52 | DEBUG    | Iteration 0161: QBER = 0.0000 (0.00%)
+2026-05-02 00:02:54 | DEBUG    | Iteration 0162: QBER = 0.0000 (0.00%)
+2026-05-02 00:02:57 | DEBUG    | Iteration 0163: QBER = 0.0000 (0.00%)
+2026-05-02 00:02:57 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 192.0.2.225 → 192.168.2.16 (TCP:22).
+2026-05-02 00:02:59 | DEBUG    | Iteration 0164: QBER = 0.0000 (0.00%)
+2026-05-02 00:03:02 | DEBUG    | Iteration 0165: QBER = 0.0000 (0.00%)
+2026-05-02 00:03:04 | DEBUG    | Iteration 0166: QBER = 0.0000 (0.00%)
+2026-05-02 00:03:07 | DEBUG    | Iteration 0167: QBER = 0.0000 (0.00%)
+2026-05-02 00:03:09 | DEBUG    | Iteration 0168: QBER = 0.0000 (0.00%)
+2026-05-02 00:03:12 | DEBUG    | Iteration 0169: QBER = 0.0000 (0.00%)
+2026-05-02 00:03:13 | INFO     | === Quantum IDS Session Ended ===
+
+2026-05-02 00:03:22 | INFO     | === Quantum IDS Session Started ===
+2026-05-02 00:03:23 | DEBUG    | Iteration 0001: QBER = 0.4630 (46.30%)
+2026-05-02 00:03:23 | CRITICAL | [CRITICAL] QUANTUM_INTRUSION: QBER = 46.3% — Active eavesdropping confirmed. Quantum key exchange is compromised. Abort session.
+2026-05-02 00:03:23 | ERROR    | [HIGH] PORT_SCAN: Port scan from 192.0.2.214: 28 unique ports probed in window.
+2026-05-02 00:03:23 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 192.0.2.214 → 192.168.1.7 (TCP:45484).
+2026-05-02 00:03:26 | DEBUG    | Iteration 0002: QBER = 0.3077 (30.77%)
+2026-05-02 00:03:26 | CRITICAL | [CRITICAL] QUANTUM_INTRUSION: QBER = 30.8% — Active eavesdropping confirmed. Quantum key exchange is compromised. Abort session.
+2026-05-02 00:03:26 | ERROR    | [HIGH] PORT_SCAN: Port scan from 192.0.2.214: 28 unique ports probed in window.
+2026-05-02 00:03:26 | ERROR    | [HIGH] PORT_SCAN: Port scan from 203.0.113.144: 56 unique ports probed in window.
+2026-05-02 00:03:26 | ERROR    | [HIGH] DDOS: DDoS flood targeting 192.168.3.23: 56 packets in analysis window.
+2026-05-02 00:03:26 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 203.0.113.144 → 192.168.3.23 (TCP:17370).
+2026-05-02 00:03:29 | DEBUG    | Iteration 0003: QBER = 0.1923 (19.23%)
+2026-05-02 00:03:29 | ERROR    | [HIGH] QUANTUM_INTRUSION: QBER = 19.2% — Strong eavesdropping signal. Significant qubit interception detected.
+2026-05-02 00:03:29 | ERROR    | [HIGH] DDOS: DDoS flood targeting 192.168.2.24: 120 packets in analysis window.
+2026-05-02 00:03:32 | DEBUG    | Iteration 0004: QBER = 0.2653 (26.53%)
+2026-05-02 00:03:32 | CRITICAL | [CRITICAL] QUANTUM_INTRUSION: QBER = 26.5% — Active eavesdropping confirmed. Quantum key exchange is compromised. Abort session.
+2026-05-02 00:03:32 | ERROR    | [HIGH] DDOS: DDoS flood targeting 192.168.2.24: 85 packets in analysis window.
+2026-05-02 00:03:32 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 192.0.2.164 → 192.168.3.10 (TCP:443).
+2026-05-02 00:03:32 | CRITICAL | [CRITICAL] MITM_DETECTED: Man-in-the-Middle relay detected! Traffic routed through 192.0.2.164.
+2026-05-02 00:03:34 | DEBUG    | Iteration 0005: QBER = 0.2182 (21.82%)
+2026-05-02 00:03:34 | CRITICAL | [CRITICAL] QUANTUM_INTRUSION: QBER = 21.8% — Active eavesdropping confirmed. Quantum key exchange is compromised. Abort session.
+2026-05-02 00:03:34 | ERROR    | [HIGH] PORT_SCAN: Port scan from 203.0.113.247: 46 unique ports probed in window.
+2026-05-02 00:03:34 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 203.0.113.247 → 192.168.1.7 (TCP:7418).
+2026-05-02 00:03:37 | DEBUG    | Iteration 0006: QBER = 0.3265 (32.65%)
+2026-05-02 00:03:37 | CRITICAL | [CRITICAL] QUANTUM_INTRUSION: QBER = 32.7% — Active eavesdropping confirmed. Quantum key exchange is compromised. Abort session.
+2026-05-02 00:03:37 | ERROR    | [HIGH] DDOS: DDoS flood targeting 192.168.3.21: 114 packets in analysis window.
+2026-05-02 00:03:40 | DEBUG    | Iteration 0007: QBER = 0.2400 (24.00%)
+2026-05-02 00:03:40 | CRITICAL | [CRITICAL] QUANTUM_INTRUSION: QBER = 24.0% — Active eavesdropping confirmed. Quantum key exchange is compromised. Abort session.
+2026-05-02 00:03:40 | ERROR    | [HIGH] DDOS: DDoS flood targeting 192.168.2.21: 120 packets in analysis window.
+2026-05-02 00:03:43 | DEBUG    | Iteration 0008: QBER = 0.2000 (20.00%)
+2026-05-02 00:03:43 | ERROR    | [HIGH] QUANTUM_INTRUSION: QBER = 20.0% — Strong eavesdropping signal. Significant qubit interception detected.
+2026-05-02 00:03:43 | ERROR    | [HIGH] DDOS: DDoS flood targeting 192.168.2.6: 120 packets in analysis window.
+2026-05-02 00:03:46 | DEBUG    | Iteration 0009: QBER = 0.2364 (23.64%)
+2026-05-02 00:03:46 | CRITICAL | [CRITICAL] QUANTUM_INTRUSION: QBER = 23.6% — Active eavesdropping confirmed. Quantum key exchange is compromised. Abort session.
+2026-05-02 00:03:46 | ERROR    | [HIGH] DDOS: DDoS flood targeting 192.168.2.6: 81 packets in analysis window.
+2026-05-02 00:03:46 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 198.51.100.164 → 192.168.1.12 (TCP:443).
+2026-05-02 00:03:46 | CRITICAL | [CRITICAL] MITM_DETECTED: Man-in-the-Middle relay detected! Traffic routed through 198.51.100.164.
+2026-05-02 00:03:49 | DEBUG    | Iteration 0010: QBER = 0.2500 (25.00%)
+2026-05-02 00:03:49 | CRITICAL | [CRITICAL] QUANTUM_INTRUSION: QBER = 25.0% — Active eavesdropping confirmed. Quantum key exchange is compromised. Abort session.
+2026-05-02 00:03:49 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 198.51.100.252 → 192.168.1.20 (TCP:443).
+2026-05-02 00:03:49 | CRITICAL | [CRITICAL] MITM_DETECTED: Man-in-the-Middle relay detected! Traffic routed through 198.51.100.252.
+2026-05-02 00:03:51 | DEBUG    | Iteration 0011: QBER = 0.2364 (23.64%)
+2026-05-02 00:03:51 | CRITICAL | [CRITICAL] QUANTUM_INTRUSION: QBER = 23.6% — Active eavesdropping confirmed. Quantum key exchange is compromised. Abort session.
+2026-05-02 00:03:51 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 192.0.2.254 → 192.168.1.20 (TCP:443).
+2026-05-02 00:03:51 | CRITICAL | [CRITICAL] MITM_DETECTED: Man-in-the-Middle relay detected! Traffic routed through 192.0.2.254.
+2026-05-02 00:03:54 | DEBUG    | Iteration 0012: QBER = 0.2885 (28.85%)
+2026-05-02 00:03:54 | CRITICAL | [CRITICAL] QUANTUM_INTRUSION: QBER = 28.8% — Active eavesdropping confirmed. Quantum key exchange is compromised. Abort session.
+2026-05-02 00:03:54 | ERROR    | [HIGH] PORT_SCAN: Port scan from 203.0.113.107: 40 unique ports probed in window.
+2026-05-02 00:03:54 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 203.0.113.107 → 192.168.1.4 (TCP:44683).
+2026-05-02 00:03:57 | DEBUG    | Iteration 0013: QBER = 0.2000 (20.00%)
+2026-05-02 00:03:57 | ERROR    | [HIGH] QUANTUM_INTRUSION: QBER = 20.0% — Strong eavesdropping signal. Significant qubit interception detected.
+2026-05-02 00:03:57 | ERROR    | [HIGH] PORT_SCAN: Port scan from 203.0.113.107: 40 unique ports probed in window.
+2026-05-02 00:03:57 | ERROR    | [HIGH] PORT_SCAN: Port scan from 198.51.100.157: 33 unique ports probed in window.
+2026-05-02 00:03:57 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 198.51.100.157 → 192.168.3.29 (TCP:48845).
+2026-05-02 00:04:00 | DEBUG    | Iteration 0014: QBER = 0.1800 (18.00%)
+2026-05-02 00:04:00 | ERROR    | [HIGH] QUANTUM_INTRUSION: QBER = 18.0% — Strong eavesdropping signal. Significant qubit interception detected.
+2026-05-02 00:04:00 | ERROR    | [HIGH] PORT_SCAN: Port scan from 198.51.100.157: 33 unique ports probed in window.
+2026-05-02 00:04:00 | ERROR    | [HIGH] PORT_SCAN: Port scan from 192.0.2.251: 54 unique ports probed in window.
+2026-05-02 00:04:00 | ERROR    | [HIGH] DDOS: DDoS flood targeting 192.168.2.28: 54 packets in analysis window.
+2026-05-02 00:04:00 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 192.0.2.251 → 192.168.2.28 (TCP:47379).
+2026-05-02 00:04:03 | DEBUG    | Iteration 0015: QBER = 0.1887 (18.87%)
+2026-05-02 00:04:03 | ERROR    | [HIGH] QUANTUM_INTRUSION: QBER = 18.9% — Strong eavesdropping signal. Significant qubit interception detected.
+2026-05-02 00:04:03 | ERROR    | [HIGH] DDOS: DDoS flood targeting 192.168.2.11: 120 packets in analysis window.
+2026-05-02 00:04:05 | DEBUG    | Iteration 0016: QBER = 0.2593 (25.93%)
+2026-05-02 00:04:05 | CRITICAL | [CRITICAL] QUANTUM_INTRUSION: QBER = 25.9% — Active eavesdropping confirmed. Quantum key exchange is compromised. Abort session.
+2026-05-02 00:04:05 | ERROR    | [HIGH] DDOS: DDoS flood targeting 192.168.1.11: 120 packets in analysis window.
+2026-05-02 00:04:08 | DEBUG    | Iteration 0017: QBER = 0.2500 (25.00%)
+2026-05-02 00:04:08 | CRITICAL | [CRITICAL] QUANTUM_INTRUSION: QBER = 25.0% — Active eavesdropping confirmed. Quantum key exchange is compromised. Abort session.
+2026-05-02 00:04:08 | ERROR    | [HIGH] DDOS: DDoS flood targeting 192.168.1.11: 75 packets in analysis window.
+2026-05-02 00:04:08 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 192.0.2.150 → 192.168.1.24 (TCP:443).
+2026-05-02 00:04:08 | CRITICAL | [CRITICAL] MITM_DETECTED: Man-in-the-Middle relay detected! Traffic routed through 192.0.2.150.
+2026-05-02 00:04:11 | DEBUG    | Iteration 0018: QBER = 0.1569 (15.69%)
+2026-05-02 00:04:11 | ERROR    | [HIGH] QUANTUM_INTRUSION: QBER = 15.7% — Strong eavesdropping signal. Significant qubit interception detected.
+2026-05-02 00:04:11 | ERROR    | [HIGH] PORT_SCAN: Port scan from 198.51.100.203: 40 unique ports probed in window.
+2026-05-02 00:04:11 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 198.51.100.203 → 192.168.2.6 (TCP:6266).
+2026-05-02 00:04:14 | DEBUG    | Iteration 0019: QBER = 0.1778 (17.78%)
+2026-05-02 00:04:14 | ERROR    | [HIGH] QUANTUM_INTRUSION: QBER = 17.8% — Strong eavesdropping signal. Significant qubit interception detected.
+2026-05-02 00:04:14 | ERROR    | [HIGH] PORT_SCAN: Port scan from 198.51.100.203: 40 unique ports probed in window.
+2026-05-02 00:04:14 | ERROR    | [HIGH] PORT_SCAN: Port scan from 192.0.2.221: 49 unique ports probed in window.
+2026-05-02 00:04:14 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 192.0.2.221 → 192.168.1.5 (TCP:64282).
+2026-05-02 00:04:17 | DEBUG    | Iteration 0020: QBER = 0.3269 (32.69%)
+2026-05-02 00:04:17 | CRITICAL | [CRITICAL] QUANTUM_INTRUSION: QBER = 32.7% — Active eavesdropping confirmed. Quantum key exchange is compromised. Abort session.
+2026-05-02 00:04:17 | ERROR    | [HIGH] PORT_SCAN: Port scan from 198.51.100.203: 17 unique ports probed in window.
+2026-05-02 00:04:17 | ERROR    | [HIGH] PORT_SCAN: Port scan from 192.0.2.221: 49 unique ports probed in window.
+2026-05-02 00:04:17 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 198.51.100.126 → 192.168.3.22 (TCP:443).
+2026-05-02 00:04:17 | CRITICAL | [CRITICAL] MITM_DETECTED: Man-in-the-Middle relay detected! Traffic routed through 198.51.100.126.
+2026-05-02 00:04:19 | DEBUG    | Iteration 0021: QBER = 0.2034 (20.34%)
+2026-05-02 00:04:19 | CRITICAL | [CRITICAL] QUANTUM_INTRUSION: QBER = 20.3% — Active eavesdropping confirmed. Quantum key exchange is compromised. Abort session.
+2026-05-02 00:04:19 | ERROR    | [HIGH] DDOS: DDoS flood targeting 192.168.3.15: 120 packets in analysis window.
+2026-05-02 00:04:22 | DEBUG    | Iteration 0022: QBER = 0.1961 (19.61%)
+2026-05-02 00:04:22 | ERROR    | [HIGH] QUANTUM_INTRUSION: QBER = 19.6% — Strong eavesdropping signal. Significant qubit interception detected.
+2026-05-02 00:04:22 | ERROR    | [HIGH] DDOS: DDoS flood targeting 192.168.3.15: 91 packets in analysis window.
+2026-05-02 00:04:22 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 198.51.100.105 → 192.168.1.3 (TCP:443).
+2026-05-02 00:04:22 | CRITICAL | [CRITICAL] MITM_DETECTED: Man-in-the-Middle relay detected! Traffic routed through 198.51.100.105.
+2026-05-02 00:04:25 | DEBUG    | Iteration 0023: QBER = 0.3148 (31.48%)
+2026-05-02 00:04:25 | CRITICAL | [CRITICAL] QUANTUM_INTRUSION: QBER = 31.5% — Active eavesdropping confirmed. Quantum key exchange is compromised. Abort session.
+2026-05-02 00:04:25 | ERROR    | [HIGH] PORT_SCAN: Port scan from 192.0.2.147: 46 unique ports probed in window.
+2026-05-02 00:04:25 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 192.0.2.147 → 192.168.3.28 (TCP:57210).
+2026-05-02 00:04:28 | DEBUG    | Iteration 0024: QBER = 0.2889 (28.89%)
+2026-05-02 00:04:28 | CRITICAL | [CRITICAL] QUANTUM_INTRUSION: QBER = 28.9% — Active eavesdropping confirmed. Quantum key exchange is compromised. Abort session.
+2026-05-02 00:04:28 | ERROR    | [HIGH] PORT_SCAN: Port scan from 192.0.2.147: 46 unique ports probed in window.
+2026-05-02 00:04:28 | ERROR    | [HIGH] PORT_SCAN: Port scan from 192.0.2.191: 28 unique ports probed in window.
+2026-05-02 00:04:28 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 192.0.2.191 → 192.168.2.12 (TCP:56151).
+2026-05-02 00:04:31 | DEBUG    | Iteration 0025: QBER = 0.2037 (20.37%)
+2026-05-02 00:04:31 | CRITICAL | [CRITICAL] QUANTUM_INTRUSION: QBER = 20.4% — Active eavesdropping confirmed. Quantum key exchange is compromised. Abort session.
+2026-05-02 00:04:31 | ERROR    | [HIGH] PORT_SCAN: Port scan from 192.0.2.147: 46 unique ports probed in window.
+2026-05-02 00:04:31 | ERROR    | [HIGH] PORT_SCAN: Port scan from 192.0.2.191: 28 unique ports probed in window.
+2026-05-02 00:04:31 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 198.51.100.88 → 192.168.2.13 (TCP:443).
+2026-05-02 00:04:31 | CRITICAL | [CRITICAL] MITM_DETECTED: Man-in-the-Middle relay detected! Traffic routed through 198.51.100.88.
+2026-05-02 00:04:34 | DEBUG    | Iteration 0026: QBER = 0.3023 (30.23%)
+2026-05-02 00:04:34 | CRITICAL | [CRITICAL] QUANTUM_INTRUSION: QBER = 30.2% — Active eavesdropping confirmed. Quantum key exchange is compromised. Abort session.
+2026-05-02 00:04:34 | ERROR    | [HIGH] DDOS: DDoS flood targeting 192.168.2.16: 115 packets in analysis window.
+2026-05-02 00:04:36 | DEBUG    | Iteration 0027: QBER = 0.2353 (23.53%)
+2026-05-02 00:04:36 | CRITICAL | [CRITICAL] QUANTUM_INTRUSION: QBER = 23.5% — Active eavesdropping confirmed. Quantum key exchange is compromised. Abort session.
+2026-05-02 00:04:36 | ERROR    | [HIGH] PORT_SCAN: Port scan from 192.0.2.21: 53 unique ports probed in window.
+2026-05-02 00:04:36 | ERROR    | [HIGH] DDOS: DDoS flood targeting 192.168.2.16: 52 packets in analysis window.
+2026-05-02 00:04:36 | ERROR    | [HIGH] DDOS: DDoS flood targeting 192.168.1.8: 53 packets in analysis window.
+2026-05-02 00:04:36 | INFO     | [LOW] SUSPICIOUS_IP: Traffic from known-suspicious IP 192.0.2.21 → 192.168.1.8 (TCP:29962).
+2026-05-02 00:04:39 | INFO     | === Quantum IDS Session Ended ===
+
